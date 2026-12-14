@@ -23,9 +23,9 @@ namespace Unity.Services.Authentication.Samples
             }
             
             #if UNITY_ANDROID && !UNITY_EDITOR
-            await SignInAsync(AuthProviderType.GooglePlayGames);
+            await SignInAsync(ProviderType.GooglePlayGames);
             #elif UNITY_IOS && !UNITY_EDITOR
-            await SignInAsync(AuthProviderType.AppleGameCenter);
+            await SignInAsync(ProviderType.AppleGameCenter);
             #else
             await SignInAsync(ProviderType.UnityPlayerAccounts);
             #endif

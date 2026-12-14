@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace Unity.Notifications
 {
-    using iOS;
+    //using iOS;
     
     public class IOSNotification : MonoBehaviour, INotification
     {

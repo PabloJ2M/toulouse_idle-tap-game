@@ -24,9 +24,9 @@ public class ClickManagerDetector : MonoBehaviour // script general para detecta
     private void DetectInput(InputAction.CallbackContext ctx) // ahora si funciona :)
     {        
         Vector2 position = Vector2.zero;
-        if (Touchscreen.current != null && Touchscreen.current.primaryTouch.press.isPressed)
+        if (ctx.control.device is Touchscreen touchscreen)
             position = Touchscreen.current.primaryTouch.position.ReadValue();
-        else 
+        else if(ctx.control.device is Mouse mouse)
             position = Mouse.current.position.ReadValue();
 
         var obj = InputUtils.GetTopUIElement(position);

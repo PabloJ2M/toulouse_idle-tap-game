@@ -5,9 +5,12 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/_ProjectFolder/Levels/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/TestBruno.unity
+    guid: 27d388ef49208604388b431b44d79ba1
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 45dae379e3c2848e6a996dae4192903c, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: dbd5a68da4944c7499957045788e0c46, type: 3}

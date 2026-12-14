@@ -10,7 +10,7 @@ namespace Unity.Services.Economy.Samples
 
         private void Awake() => _manager = EconomyManager.Instance;
 
-        public void Add(uint amount) => _manager.AddBalanceID(balanceType, amount);
-        public void Remove(uint amount) => _manager.RemoveBalanceID(balanceType, amount);
+        public void Add(uint amount) => EconomyManager.Instance.AddBalanceID(balanceType, amount);
+        public void Remove(uint amount) => EconomyManager.Instance.RemoveBalanceID(balanceType, amount);
     }
 }
